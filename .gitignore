@@ -1,0 +1,9 @@
+.idea/
+.docker/
+venv/
+.venv/
+**/*.db
+__pycache__/
+
+# Environment variables
+.env
